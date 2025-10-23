@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Poppins:wght@400;600&display=swap');
+
+body {
+    font-size: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #e2e2e2, #c9d6ff);
+    display: flexbox;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px 40px;
+    text-align: center;
+    width: 300px;
+    transition: all 0.3s ease;
+}
+
+.profile-picture img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #00a2ff;
+    margin-bottom: 15px;
+}
+
+.profile-name {
+    font-size: 22px;
+    color: #333;
+    margin: 10px 0 5px 0;
+}
+
+.profile-description {
+    font-size: 14px;
+    font-weight: bold;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.social-icons {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-icons li {
+    display: inline-block;
+}
+
+.social-icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #f0f0f0;
+    color:var(--color);
+    font-size: 18px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    background: var(--color);
+    color:#fff;
+    transform: scale(1.1);
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin: 15px 0 25px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+.stats div {
+    text-align: center;
+}
+
+.stats strong {
+    display: block;
+    font-size: 18px;
+    color: #00a2ff;
+}
+
+.view-btn {
+    background-color: #00a2ff;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0, 162, 255, 0.3);
+    }
+
+.view-btn:hover {
+    background-color: #007acc;
+    transform: scale(1.05);
+    box-shadow: 0 5px 12px rgba(0, 162, 255, 0.5);
+    }

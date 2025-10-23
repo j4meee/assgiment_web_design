@@ -1,0 +1,39 @@
+body {
+    background: grey;
+    font-family: sans-serif;
+}
+
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 30px 100px;
+    border-radius: 10px;
+
+}
+
+button {
+    background-color: lightgrey;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.green {
+    background-color: cadetblue;
+}
+
+.yellow {
+    background-color: chocolate;
+}
+
+.purple {
+    background-color: purple;
+}
+
+
+
